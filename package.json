@@ -26,7 +26,7 @@
     "eslint": "10.8.0",
     "eslint-config-next": "16.2.12",
     "framer-motion": "^10.16.1",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "lodash.debounce": "^4.0.8",
     "marked": "^9.0.0",
